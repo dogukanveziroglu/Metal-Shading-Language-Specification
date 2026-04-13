@@ -1,0 +1,22 @@
+{
+  "$schema": "https://context7.com/schema/context7.json",
+  "projectTitle": "Metal Shading Language Specification",
+  "description": "Apple Metal Shading Language Specification v4 - markdown format for LLM consumption",
+  "folders": [],
+  "excludeFiles": [
+    "LICENSE.md",
+    "CHANGELOG.md"
+  ],
+  "rules": [
+    "Metal is C++17-based (Metal 4+) or C++14-based (prior) with extensions and restrictions",
+    "Metal does not support double, long long, unsigned long long, or long double",
+    "Use metal_stdlib header for standard library functions",
+    "Kernel functions use [[kernel]], vertex use [[vertex]], fragment use [[fragment]]",
+    "Address spaces: device, constant, threadgroup, thread, threadgroup_imageblock, object_data, ray_data",
+    "Metal 4 introduces: C++17 support, Tensors, Per-Vertex values, Metal Performance Primitives",
+    "Metal does not support: dynamic_cast, RTTI, new/delete, exceptions, goto, virtual, derived classes",
+    "Metal 2.3+ supports lambda expressions and function pointers",
+    "Use [[visible]] attribute for functions accessible from Metal framework API",
+    "Use [[stitchable]] for functions used in MTLFunctionStitchingGraph"
+  ]
+}
