@@ -18,5 +18,7 @@
     "Metal 2.3+ supports lambda expressions and function pointers",
     "Use [[visible]] attribute for functions accessible from Metal framework API",
     "Use [[stitchable]] for functions used in MTLFunctionStitchingGraph"
-  ]
+  ],
+    "url": "https://context7.com/dogukanveziroglu/metal-shading-language-specification",
+    "public_key": "pk_BwQcJMWHCWITLCvUcHnCH"
 }
